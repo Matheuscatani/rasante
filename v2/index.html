@@ -1,0 +1,261 @@
+<!doctype html>
+<html lang="pt-BR" class="carregando inicio">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Rasante · Passagem barata saindo de Goiânia</title>
+<meta name="robots" content="noindex">
+<meta name="claude:search" content="Landing page do Rasante, alertas de passagem aérea barata saindo de Goiânia. Rolando a página, o visitante vê a janela de um avião, cartões das regiões do Brasil, um globo com as rotas e um cartão de embarque, e no fim escolhe um dos dois planos. Visual escuro com laranja, em 3D, no estilo de um filme de rolagem.">
+<meta name="description" content="A equipe do Rasante confere 43 destinos saindo de Goiânia a cada 30 minutos, só ida e ida e volta, e manda um e-mail quando a passagem cai bem abaixo do preço normal.">
+<meta name="theme-color" content="#1a1613">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<style>html,body{background:#1a1613;margin:0}html.carregando{overflow:hidden}html.inicio .nav,.palco__gl{opacity:0}html:not(.estilo) body{visibility:hidden}html:not(.estilo) *{transition:none!important}</style>
+  <script type="module" crossorigin src="./assets/index-C9ObgHFF.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-CBq9AVnZ.css">
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-aviao" viewBox="0 0 24 24"><path fill="currentColor" d="M21.5 15.6v-1.9l-8-5V3.3c0-.8-.7-1.5-1.5-1.5s-1.5.7-1.5 1.5v5.4l-8 5v1.9l8-2.5v5.4l-2 1.5v1.5l3.5-1 3.5 1v-1.5l-2-1.5v-5.4l8 2.5Z"/></symbol>
+  <symbol id="i-seta" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M4 12h15m-6-6 6 6-6 6"/></symbol>
+  <symbol id="i-logo" viewBox="0 0 40 40"><circle cx="20" cy="20" r="20" fill="#ff6b3d"/><path d="M8 25c7-1 14-4 24-12l-2 7c-6 4-13 6-22 5Z" fill="#fff"/><path d="M15 21 11 13h4l7 6Z" fill="#fff"/></symbol>
+</svg>
+
+<header class="nav">
+  <a class="nav__marca" href="#" data-ir="abertura" aria-label="Rasante, início"><svg class="nav__logo" aria-hidden="true"><use href="#i-logo"/></svg>rasante</a>
+  <nav class="nav__links" aria-label="Seções">
+    <a class="picote" href="#destinos" data-ir="destinos">Destinos</a>
+    <a class="picote" href="#mundo" data-ir="mundo">Rotas</a>
+    <a class="picote" href="#cartao" data-ir="cartao">O alerta</a>
+    <a class="picote" href="#planos" data-ir="fecho">Planos</a>
+  </nav>
+  <div class="nav__contato">
+    <span>Conferido a cada 30 min</span>
+    <a class="picote" href="https://rasantegyn.com.br/painel.html">Entrar</a>
+  </div>
+  <a class="nav__aviao btn-aviao" href="#planos" data-ir="fecho" aria-label="Ver os planos"><svg aria-hidden="true"><use href="#i-aviao"/></svg></a>
+</header>
+
+<main>
+  <div class="palco">
+    <div class="palco__palavra" aria-hidden="true"><span>Brasil</span></div>
+    <canvas class="palco__gl" aria-hidden="true"></canvas>
+    <canvas class="palco__rotas" aria-hidden="true"></canvas>
+
+    <!-- 1 · abertura -->
+    <section class="cena abertura" id="abertura" aria-labelledby="abertura-titulo">
+      <div class="abertura__topo">
+        <h1 class="titulo abertura__titulo" id="abertura-titulo" data-linhas>Passagem lá embaixo</h1>
+        <p class="abertura__sub" data-linhas>Saindo de Goiânia, para 43 destinos</p>
+      </div>
+      <div class="abertura__janelas" aria-hidden="true"></div>
+      <div class="abertura__pe">
+        <p class="abertura__esq" data-linhas>Só ida ou ida e volta,<br>conferido a cada 30 minutos.</p>
+        <div class="par-cta abertura__cta">
+          <a class="btn" href="#planos" data-ir="fecho"><span class="btn__txt"><span>Quero os alertas</span><span aria-hidden="true">Quero os alertas</span></span></a>
+          <a class="btn-aviao" href="#destinos" data-ir="destinos" aria-label="Ver os destinos"><svg aria-hidden="true"><use href="#i-aviao"/></svg></a>
+        </div>
+        <p class="abertura__dir" data-linhas>Quando o preço despenca,<br>o alerta chega no seu e-mail.</p>
+      </div>
+    </section>
+
+    <!-- 2 · pela janela -->
+    <section class="cena voo" aria-labelledby="voo-titulo">
+      <h2 class="titulo voo__titulo" id="voo-titulo" data-linhas>Pra onde<br>você quer ir?</h2>
+      <p class="voo__texto" data-linhas>Praia, serra, floresta ou capital.<br>A equipe vigia o preço de todas.</p>
+    </section>
+
+    <!-- 3 · destinos -->
+    <section class="cena destinos" id="destinos" aria-label="Destinos por região">
+      <article class="card" data-tipo="Nordeste">
+        <div class="card__foto"><img src="img/destino-ilhas.webp" alt="Ilha de mar verde e areia branca, vista do alto" width="1672" height="941"></div>
+        <div class="card__sombra"></div>
+        <div class="card__texto">
+          <h2 class="titulo card__titulo" data-linhas>Nordeste</h2>
+          <p class="card__frase" data-linhas>Praia, piscina natural e dunas,<br>de Salvador a Noronha.</p>
+        </div>
+        <div class="card__vidro">
+          <p class="card__dias">16 destinos</p>
+          <p class="card__preco" data-regiao="Nordeste">Conferidos a cada 30 min</p>
+          <a class="card__ir" href="#planos" data-ir="fecho">Quero os alertas <svg aria-hidden="true"><use href="#i-seta"/></svg></a>
+        </div>
+      </article>
+      <article class="card" data-tipo="Sul">
+        <div class="card__foto"><img src="img/destino-serras.webp" alt="Serra coberta de mata e neblina ao amanhecer" width="1672" height="941" loading="lazy"></div>
+        <div class="card__sombra"></div>
+        <div class="card__texto">
+          <h2 class="titulo card__titulo" data-linhas>Sul</h2>
+          <p class="card__frase" data-linhas>Serra, frio e as Cataratas,<br>de Floripa a Foz do Iguaçu.</p>
+        </div>
+        <div class="card__vidro">
+          <p class="card__dias">8 destinos</p>
+          <p class="card__preco" data-regiao="Sul">Conferidos a cada 30 min</p>
+          <a class="card__ir" href="#planos" data-ir="fecho">Quero os alertas <svg aria-hidden="true"><use href="#i-seta"/></svg></a>
+        </div>
+      </article>
+      <article class="card" data-tipo="Norte">
+        <div class="card__foto"><img src="img/destino-norte.webp" alt="Rio escuro entre a floresta amazônica, perto de Manaus" width="1920" height="1080" loading="lazy"></div>
+        <div class="card__sombra"></div>
+        <div class="card__texto">
+          <h2 class="titulo card__titulo" data-linhas>Norte</h2>
+          <p class="card__frase" data-linhas>Rio, floresta e Amazônia,<br>de Manaus a Boa Vista.</p>
+        </div>
+        <div class="card__vidro">
+          <p class="card__dias">9 destinos</p>
+          <p class="card__preco" data-regiao="Norte">Conferidos a cada 30 min</p>
+          <a class="card__ir" href="#planos" data-ir="fecho">Quero os alertas <svg aria-hidden="true"><use href="#i-seta"/></svg></a>
+        </div>
+      </article>
+      <article class="card" data-tipo="Sudeste">
+        <div class="card__foto"><img src="img/destino-sudeste.webp" alt="Baía de Botafogo e Urca, no Rio de Janeiro, vistas do alto" width="1920" height="1080" loading="lazy"></div>
+        <div class="card__sombra"></div>
+        <div class="card__texto">
+          <h2 class="titulo card__titulo" data-linhas>Sudeste</h2>
+          <p class="card__frase" data-linhas>Capitais, Bonito e o Pantanal,<br>com o Centro-Oeste junto.</p>
+        </div>
+        <div class="card__vidro">
+          <p class="card__dias">10 destinos</p>
+          <p class="card__preco" data-regiao="Sudeste,Centro-Oeste">Conferidos a cada 30 min</p>
+          <a class="card__ir" href="#planos" data-ir="fecho">Quero os alertas <svg aria-hidden="true"><use href="#i-seta"/></svg></a>
+        </div>
+      </article>
+    </section>
+
+    <!-- 4 · rotas -->
+    <section class="cena mundo" id="mundo" aria-label="As rotas saindo de Goiânia">
+      <p class="mundo__esq" data-linhas>43 destinos saindo<br>de Goiânia, todo dia.</p>
+      <p class="mundo__dir" data-linhas>LATAM, GOL e Azul,<br>6 meses à frente.</p>
+      <div class="mundo__rotulos">
+        <span class="rotulo rotulo--casa">Goiânia</span>
+        <button class="rotulo" type="button" data-ir="destinos" data-card="0" tabindex="-1">Nordeste</button>
+        <button class="rotulo" type="button" data-ir="destinos" data-card="1" tabindex="-1">Sul</button>
+        <button class="rotulo" type="button" data-ir="destinos" data-card="2" tabindex="-1">Norte</button>
+        <button class="rotulo" type="button" data-ir="destinos" data-card="3" tabindex="-1">Sudeste</button>
+      </div>
+      <div class="par-cta mundo__cta">
+        <a class="btn" href="#planos" data-ir="fecho"><span class="btn__txt"><span>Ver os planos</span><span aria-hidden="true">Ver os planos</span></span></a>
+        <a class="btn-aviao" href="#cartao" data-ir="cartao" aria-label="Ver um alerta de verdade"><svg aria-hidden="true"><use href="#i-aviao"/></svg></a>
+      </div>
+    </section>
+
+    <!-- 5 · o alerta: o cartão de embarque com a passagem da última coleta -->
+    <section class="cena cartao" id="cartao" aria-label="Um alerta de passagem">
+      <div class="bilhete">
+        <div class="bilhete__papel">
+          <canvas class="bilhete__mapa" aria-hidden="true"></canvas>
+          <div class="bilhete__corpo">
+            <div class="bilhete__cab">
+              <span class="bilhete__marca">rasante</span>
+              <span class="bilhete__tit" data-bilhete="tit">Como funciona</span>
+              <span class="bilhete__tipo">Cartão de embarque</span>
+            </div>
+            <div class="bilhete__rota">
+              <div><p class="bilhete__rot">De</p><p class="bilhete__lugar">Goiânia</p></div>
+              <svg class="bilhete__aviao" aria-hidden="true"><use href="#i-aviao"/></svg>
+              <div><p class="bilhete__rot">Para</p><p class="bilhete__lugar" data-bilhete="para">Passagem barata</p></div>
+            </div>
+            <ol class="bilhete__campos">
+              <li class="campo">
+                <p class="bilhete__rot" data-bilhete="r0">01 · Conferência</p>
+                <p class="campo__valor" data-flap="30 min" data-bilhete="v0">30 min</p>
+                <p class="campo__texto" data-bilhete="t0">A equipe lê o menor preço de cada dia em LATAM, GOL e Azul.</p>
+              </li>
+              <li class="campo">
+                <p class="bilhete__rot" data-bilhete="r1">02 · Comparação</p>
+                <p class="campo__valor" data-flap="30 dias" data-bilhete="v1">30 dias</p>
+                <p class="campo__texto" data-bilhete="t1">Cada rota tem o seu preço normal, das coletas do último mês.</p>
+              </li>
+              <li class="campo">
+                <p class="bilhete__rot" data-bilhete="r2">03 · Alerta</p>
+                <p class="campo__valor" data-flap="35%" data-bilhete="v2">35%</p>
+                <p class="campo__texto" data-bilhete="t2">Caiu isso abaixo do normal? Chega um e-mail para você.</p>
+              </li>
+            </ol>
+          </div>
+          <div class="bilhete__baixo">
+            <a class="btn" href="#planos" data-ir="fecho"><span class="btn__txt"><span>Quero os alertas</span><span aria-hidden="true">Quero os alertas</span></span></a>
+            <p class="bilhete__nota">Pagamento único, a partir de R$ 29,99.</p>
+          </div>
+          <div class="canhoto" role="button" tabindex="0" aria-label="Destacar o canhoto">
+            <span class="canhoto__marca">rasante</span>
+            <dl class="canhoto__dados">
+              <div><dt>Passageiro</dt><dd>Você</dd></div>
+              <div><dt>Origem</dt><dd>GYN</dd></div>
+              <div><dt data-bilhete="cdt">Embarque</dt><dd data-bilhete="cdd">Quando baixar</dd></div>
+            </dl>
+            <div class="canhoto__barras" aria-hidden="true"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6 · a noite e os planos -->
+    <section class="cena fecho" id="planos" aria-labelledby="fecho-titulo">
+      <div class="fecho__topo">
+        <h2 class="titulo fecho__titulo" id="fecho-titulo" data-linhas>Escolha o seu bilhete</h2>
+        <p class="fecho__sub" data-linhas>Pagamento único no Pix ou no cartão. Sem mensalidade.</p>
+      </div>
+      <div class="form planos">
+        <div class="planos__lista">
+          <div class="plano">
+            <p class="plano__nome">1 ano de alertas</p>
+            <p class="plano__preco"><small>R$</small> 29,99</p>
+            <p class="plano__nota">por 12 meses, R$ 2,50 por mês</p>
+            <a class="btn plano__ir" href="https://pay.kiwify.com.br/cllMDNS"><span class="btn__txt"><span>Assinar 1 ano</span><span aria-hidden="true">Assinar 1 ano</span></span></a>
+          </div>
+          <div class="plano plano--vitalicio">
+            <p class="plano__nome">Acesso vitalício <span class="plano__selo">sai mais barato</span></p>
+            <p class="plano__preco"><small>R$</small> 49,99</p>
+            <p class="plano__nota">uma vez só, nunca renova</p>
+            <a class="btn plano__ir" href="https://pay.kiwify.com.br/M8Yt5l7"><span class="btn__txt"><span>Quero vitalício</span><span aria-hidden="true">Quero vitalício</span></span></a>
+          </div>
+        </div>
+        <p class="planos__nota">E-mail quando a passagem despenca · painel com o calendário de preços · 7 dias para desistir, dinheiro de volta</p>
+      </div>
+    </section>
+  </div>
+</main>
+
+<footer class="rodape">
+  <div class="rodape__topo">
+    <a class="rodape__marca" href="#" data-ir="abertura">rasante</a>
+    <p class="rodape__frase">Alertas de passagem barata<br>saindo de Goiânia.</p>
+  </div>
+  <div class="rodape__meio">
+    <div class="rodape__colunas">
+      <div>
+        <p class="rodape__rot">Destinos</p>
+        <ul>
+          <li><a class="picote" href="#destinos" data-ir="destinos" data-card="0">Nordeste</a></li>
+          <li><a class="picote" href="#destinos" data-ir="destinos" data-card="1">Sul</a></li>
+          <li><a class="picote" href="#destinos" data-ir="destinos" data-card="2">Norte</a></li>
+          <li><a class="picote" href="#destinos" data-ir="destinos" data-card="3">Sudeste e Centro-Oeste</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="rodape__rot">Rasante</p>
+        <ul>
+          <li><a class="picote" href="#planos" data-ir="fecho">Planos</a></li>
+          <li><a class="picote" href="https://rasantegyn.com.br/painel.html">Entrar no painel</a></li>
+          <li><a class="picote" href="#cartao" data-ir="cartao">Um alerta de verdade</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="rodape__rot">Fale com a gente</p>
+        <ul>
+          <li><a class="picote" href="mailto:rasante.gyn@gmail.com">rasante.gyn@gmail.com</a></li>
+          <li><span>Respondemos por e-mail</span></li>
+          <li><span>Goiânia, GO</span></li>
+        </ul>
+      </div>
+    </div>
+    <div class="rodape__lado">
+      <img class="rodape__aviao" src="img/rodape-aviao.webp" alt="" width="400" height="200" loading="lazy">
+      <p class="rodape__legal">© 2026 Rasante · Preços de 1 adulto, com taxas, no momento da coleta.<br>Fotos: Neil Palmer/CIAT (CC BY-SA 2.0) e Wilfredor (CC0), Wikimedia Commons.</p>
+    </div>
+  </div>
+  <div class="rodape__gravura"><img src="img/rodape-gravura.webp" alt="" width="2172" height="505" loading="lazy"></div>
+</footer>
+
+</body>
+</html>
